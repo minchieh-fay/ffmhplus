@@ -1,0 +1,35 @@
+{
+  "app_name": "FFMH Plus",
+  "version": "2.0.0",
+  "server": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": false
+  },
+  "game": {
+    "window_title": "梦幻西游",
+    "window_count": 2,
+    "screenshot_interval": 0.5,
+    "action_delay": 0.3,
+    "auto_arrange_windows": true,
+    "window_positions": [
+      {"x": 0, "y": 0, "width": 800, "height": 600},
+      {"x": 810, "y": 0, "width": 800, "height": 600}
+    ]
+  },
+  "image": {
+    "template_dir": "img",
+    "match_threshold": 0.8,
+    "save_screenshots": true
+  },
+  "ai": {
+    "enabled": false,
+    "provider": "openai",
+    "model": "gpt-4o",
+    "max_retries": 3
+  },
+  "logging": {
+    "level": "INFO",
+    "dir": "logs"
+  }
+}
